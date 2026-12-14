@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Bete Handel AS | Konseptutkast</title>
+<meta name="description" content="Uoffisielt nettsidekonsept for Bete Handel AS i Mathopen, Bergen. Brøyting, gartnertjenester og drift av eiendom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--navy:#142f3b;--navy2:#1d4652;--ice:#c9e4e8;--light:#f5f8f8;--cream:#fbfaf6;--ink:#173744;--muted:#657b82;--accent:#f1a064;--line:#dce7e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:var(--cream)}a{text-decoration:none;color:inherit}
+.notice{text-align:center;padding:10px 15px;background:var(--ice);color:var(--navy);font-weight:800;font-size:10px;letter-spacing:.19em;text-transform:uppercase}
+.wrap{width:min(1130px,calc(100% - 52px));margin:auto}.header{background:#fff}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:13px;align-items:center}.logo{width:44px;height:44px;display:grid;place-items:center;background:var(--navy);color:var(--ice);border-radius:12px;font-weight:800;font-size:15px}.brand strong{display:block;font-size:14px}.brand small{display:block;font-size:9px;color:#71848a;letter-spacing:.16em;font-weight:800;margin-top:3px}.links{display:flex;align-items:center;gap:27px;font-size:13px;font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;background:var(--accent);color:#172f39;font-weight:800;font-size:13px;border-radius:6px;white-space:nowrap;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn-dark{background:var(--navy);color:white}.btn-outline{border:1px solid #8eabb2;background:transparent;color:white}
+.hero{background:linear-gradient(115deg,#142f3b,#1e4a57);color:#fff;padding:91px 0 101px}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:78px;align-items:center}.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:800;color:var(--ice)}
+h1,h2,h3,p{margin-top:0}h1,h2{font-family:Manrope,Arial,sans-serif;letter-spacing:-.055em}h1{font-size:clamp(48px,5.2vw,70px);line-height:1.08;margin:22px 0}.hero h1 em{font-style:normal;color:var(--accent)}.intro{font-size:16px;line-height:1.85;color:#c9dadd;max-width:500px;margin-bottom:28px}.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.hero-photo{position:relative;margin:0}.hero-photo img{display:block;width:100%;height:385px;object-fit:cover;border-radius:82px 12px 12px 12px;box-shadow:15px 15px 0 #527783}.photo-caption{position:absolute;left:15px;right:15px;bottom:16px;background:#102f3bdc;padding:12px 14px;border-radius:5px;color:white;font-size:11px;font-weight:700}
+.trust-strip{background:#e7f0f1;padding:19px 0}.trust-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.trust-inner strong{font-size:14px}.trust-inner span{font-size:12px;color:var(--muted)}.trust-pill{border:1px solid #b6d0d5;border-radius:30px;padding:8px 14px;font-size:11px;font-weight:800;color:var(--navy);white-space:nowrap}
+.section{padding:91px 0}.sect-head{display:grid;grid-template-columns:1.25fr 1fr;gap:85px;align-items:end;margin-bottom:37px}.kicker{color:#398393}.section h2{font-size:clamp(34px,3.4vw,47px);line-height:1.16;margin:13px 0}.muted{color:var(--muted);line-height:1.85;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:32px 27px;min-height:218px}.card .num{color:#398393;font-weight:800;font-size:11px;letter-spacing:.13em}.card h3{font-size:20px;margin:26px 0 12px}.card p{font-size:14px;line-height:1.8;color:var(--muted);margin-bottom:0}
+.about{background:#e8f0f0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:78px;align-items:center}.facts{background:white;border-radius:12px;padding:30px 35px;box-shadow:0 12px 35px #1939340b}.facts h3{font-size:19px}.facts dl{margin:0}.facts div{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;border-bottom:1px solid #e7ecee;padding:13px 0;font-size:13px}.facts div:last-child{border:0}.facts dt{color:#819198}.facts dd{margin:0;font-weight:800;text-align:right}
+.contact{background:var(--navy);color:white}.contact h2{font-size:clamp(32px,4vw,51px)}.contact .muted{color:#bfd2d7;max-width:670px}.contact .buttons{margin-top:27px}.fineprint{font-size:12px;line-height:1.8;color:#a9c2c8;max-width:790px;margin-top:30px}.footer{background:#0d242d;color:#a9c0c5;padding:24px 0;font-size:12px}.footer .wrap{display:flex;justify-content:space-between;gap:25px}
+@media(max-width:780px){.wrap{width:min(100% - 32px,550px)}.links a:not(.btn){display:none}.nav{height:73px}.brand strong{font-size:11px}.hero{padding:62px 0 74px}.hero-grid,.sect-head,.about-grid{grid-template-columns:1fr;gap:34px}.hero-photo img{height:285px}.section{padding:68px 0}.cards{grid-template-columns:1fr}.card{min-height:auto}.trust-inner{align-items:flex-start;flex-direction:column;gap:8px}.footer .wrap{flex-direction:column}.hero h1{font-size:46px}.links .btn{padding:12px 14px;font-size:11px}.facts{padding:25px 22px}.facts div{gap:12px}}
+</style>
+</head>
+<body>
+<div class="notice">Konseptutkast · Ikke offisiell nettside</div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#topp" aria-label="Bete Handel AS – toppen av siden"><span class="logo">BH</span><span><strong>Bete Handel AS</strong><small>EIENDOMSDRIFT · MATHOPEN / BERGEN</small></span></a>
+<nav class="links" aria-label="Hovedmeny"><a href="#tjenester">Tjenester</a><a href="#om">Om firmaet</a><a href="#kontakt">Kontakt</a><a class="btn btn-dark" href="#kontakt">Ta kontakt</a></nav>
+</div></header>
+<main id="topp">
+<section class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Brøyting og eiendomsdrift · Bergen</div>
+<h1>Klart for vinteren.<br><em>Stell gjennom året.</em></h1>
+<p class="intro">Bete Handel AS er registrert med aktivitet innen brøyting, gartnertjenester og drift av eiendom. Ta kontakt for å avklare aktuelle oppdrag og behov.</p>
+<div class="buttons"><a class="btn" href="mailto:bjorto@yahoo.no?subject=Foresp%C3%B8rsel%20til%20Bete%20Handel%20AS">Send en forespørsel ↗</a><a class="btn btn-outline" href="#tjenester">Se tjenesteområder</a></div>
+</div><figure class="hero-photo">
+<img src="https://images.pexels.com/photos/27306433/pexels-photo-27306433/free-photo-of-snow-clearing.jpeg?auto=compress&amp;dpr=1&amp;h=1000&amp;w=1500" alt="Illustrasjonsfoto av en traktor som brøyter snø i et byområde" loading="eager">
+<figcaption class="photo-caption">Illustrasjonsfoto · Ikke dokumentert arbeid utført av Bete Handel AS</figcaption>
+</figure></div></section>
+<div class="trust-strip"><div class="wrap trust-inner"><strong>Lokalt registrert i Bergen</strong><span>Registrert aktivitet: brøyting, gartnertjenester og drift av eiendom.</span><span class="trust-pill">Etablert i 1995</span></div></div>
+<section class="section" id="tjenester"><div class="wrap">
+<div class="sect-head"><div><div class="eyebrow kicker">Tjenesteområder</div><h2>Praktisk hjelp<br>ute og rundt eiendommen.</h2></div><p class="muted">Tjenesteområdene tar utgangspunkt i virksomhetens registrerte aktivitet. Oppdrag, omfang og tilgjengelighet må avklares direkte med firmaet.</p></div>
+<div class="cards">
+<article class="card"><div class="num">01 / VINTER</div><h3>Brøyting og strøing</h3><p>Ta kontakt om behov for snørydding og strøing. Aktuelle områder og omfang avtales direkte med firmaet.</p></article>
+<article class="card"><div class="num">02 / UTEMILJØ</div><h3>Gartnertjenester</h3><p>Spør om muligheter for arbeid med uteområder og grøntarealer. Konkrete oppgaver avklares ved forespørsel.</p></article>
+<article class="card"><div class="num">03 / EIENDOM</div><h3>Drift av eiendom</h3><p>Ta kontakt for å diskutere praktiske oppgaver knyttet til drift og oppfølging av eiendom.</p></article>
+</div></div></section>
+<section class="section about" id="om"><div class="wrap about-grid"><div>
+<div class="eyebrow kicker">Om firmaet</div><h2>En etablert virksomhet<br>i Mathopen.</h2>
+<p class="muted">Bete Handel AS er et aksjeselskap med forretningsadresse i Mathopen, Bergen. Selskapet ble etablert i 1995 og er registrert innen annen rengjøringsvirksomhet og snømåking.</p>
+<p class="muted">Den registrerte aktiviteten omfatter brøyting, gartnertjenester og drift av eiendom. Dette er et uoffisielt nettsidekonsept basert på offentlig tilgjengelige foretaksopplysninger.</p>
+</div><aside class="facts"><h3>Bedriftsinformasjon</h3><dl>
+<div><dt>Foretak</dt><dd>Bete Handel AS</dd></div><div><dt>Org.nr.</dt><dd>975 856 046</dd></div><div><dt>Etablert</dt><dd>1995</dd></div><div><dt>Bransje</dt><dd>Renhold og snømåking</dd></div><div><dt>Adresse</dt><dd>Håkonshellaveien 227E<br>5174 Mathopen</dd></div>
+</dl></aside></div></section>
+<section class="section contact" id="kontakt"><div class="wrap">
+<div class="eyebrow">Kontakt</div><h2>Har du et oppdrag<br>eller en forespørsel?</h2>
+<p class="muted">Ta kontakt med Bete Handel AS for å diskutere behov innen brøyting, gartnertjenester eller drift av eiendom.</p>
+<div class="buttons"><a class="btn" href="mailto:bjorto@yahoo.no?subject=Foresp%C3%B8rsel%20til%20Bete%20Handel%20AS">Send e-post ↗</a><a class="btn btn-outline" href="tel:+4790970702">Ring 90 97 07 02</a><a class="btn btn-outline" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=H%C3%A5konshellaveien+227E%2C+5174+Mathopen">Se på kart ↗</a></div>
+<p class="fineprint">Uoffisielt konseptutkast. Dette er ikke firmaets nettside. Bildet er illustrativt og viser ikke dokumentert arbeid utført av Bete Handel AS. Innhold, bilder og tjenestebeskrivelser må godkjennes av firmaet før eventuell publisering som offisiell nettside.</p>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>© Bete Handel AS · Konseptutkast</span><span>Ikke offisiell nettside</span></div></footer>
+</body></html>
