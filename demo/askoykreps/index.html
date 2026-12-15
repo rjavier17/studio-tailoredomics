@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f35">
+  <meta name="description" content="Askøykreps AS – fangst og salg av levende sjøkreps og fersk fisk fra Askøy. Ta kontakt for dagens fangst, bestilling og henting.">
+  <title>Askøykreps | Fra havet. Rett til deg.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #102f35;
+      --ink-soft: #24464b;
+      --sea: #c8ded5;
+      --sea-light: #e9f0e9;
+      --sand: #f5f1e8;
+      --paper: #fbfaf6;
+      --coral: #e88b65;
+      --muted: #6f8582;
+      --line: rgba(16,47,53,.14);
+      --white: #fff;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'DM Sans', Arial, sans-serif;
+      --display: 'Manrope', 'DM Sans', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .concept-bar { min-height: 24px; display: flex; align-items: center; justify-content: center; padding: 5px 16px; background: #d8e8df; color: var(--ink); font-size: 9px; font-weight: 700; letter-spacing: .2em; text-align: center; }
+    .site-header { position: relative; z-index: 2; background: rgba(251,250,246,.97); border-bottom: 1px solid rgba(16,47,53,.06); }
+    .nav-wrap { width: min(1160px, calc(100% - 48px)); min-height: 78px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+    .brand-mark { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 14px 14px 14px 4px; background: var(--ink); color: #e9c59b; font-family: var(--display); font-size: 13px; font-weight: 800; letter-spacing: -.04em; }
+    .brand-name { display: block; font-family: var(--display); font-size: 15px; line-height: 1.2; font-weight: 800; letter-spacing: -.035em; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 30px; }
+    .nav-links a { text-decoration: none; font-size: 12px; font-weight: 700; transition: color .2s ease; }
+    .nav-links a:hover { color: #b75f3d; }
+    .nav-links .nav-cta { padding: 13px 19px; border-radius: 6px; color: white; background: var(--ink); }
+    .hero { position: relative; overflow: hidden; background: var(--ink); color: white; }
+    .hero::after { content: ''; position: absolute; width: 470px; height: 470px; right: -175px; top: -260px; border: 1px solid rgba(200,222,213,.18); border-radius: 50%; box-shadow: 0 0 0 42px rgba(200,222,213,.035), 0 0 0 86px rgba(200,222,213,.025); pointer-events: none; }
+    .hero-inner { position: relative; z-index: 1; width: min(1160px, calc(100% - 48px)); min-height: 535px; margin: auto; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 70px; padding: 66px 0 72px; }
+    .eyebrow { margin: 0 0 20px; color: #d9b98e; font-size: 9px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 570px; margin-bottom: 22px; font-family: var(--display); font-size: clamp(43px, 5.4vw, 72px); line-height: .99; font-weight: 800; letter-spacing: -.065em; }
+    h1 span { display: block; color: #c8ded5; }
+    .hero-copy { max-width: 470px; margin-bottom: 28px; color: rgba(255,255,255,.76); font-size: 15px; line-height: 1.8; }
+    .button-row { display: flex; flex-wrap: wrap; gap: 11px; align-items: center; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 47px; padding: 0 19px; border: 1px solid transparent; border-radius: 5px; text-decoration: none; font-size: 12px; font-weight: 800; transition: transform .2s ease, background .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: #e8bd8b; color: var(--ink); }
+    .button-outline { border-color: rgba(255,255,255,.36); color: white; }
+    .hero-note { margin: 21px 0 0; color: rgba(255,255,255,.46); font-size: 10px; line-height: 1.6; }
+    .hero-visual { position: relative; min-width: 0; }
+    .hero-photo-frame { position: relative; padding: 0 0 17px 17px; }
+    .hero-photo-frame::before { content: ''; position: absolute; left: 0; bottom: 0; width: 78%; height: 74%; border: 1px solid rgba(200,222,213,.35); border-radius: 4px 28px 4px 4px; }
+    .hero-photo { position: relative; display: block; width: 100%; height: 380px; object-fit: cover; object-position: center 57%; border-radius: 4px 28px 4px 4px; box-shadow: 0 18px 55px rgba(0,0,0,.22); background: #31545a; }
+    .photo-caption { position: absolute; left: 34px; right: 17px; bottom: 32px; padding: 11px 14px; background: rgba(10,39,44,.84); color: rgba(255,255,255,.88); font-size: 9px; letter-spacing: .04em; }
+    .trust-strip { background: var(--sea); }
+    .trust-inner { width: min(1160px, calc(100% - 48px)); min-height: 70px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .trust-title { font-family: var(--display); font-size: 13px; font-weight: 800; }
+    .trust-copy { color: #526d68; font-size: 11px; }
+    .trust-pill { padding: 8px 13px; border: 1px solid rgba(16,47,53,.2); border-radius: 99px; font-size: 10px; font-weight: 700; white-space: nowrap; }
+    .section { padding: 100px 0; }
+    .container { width: min(1160px, calc(100% - 48px)); margin: auto; }
+    .section-head { display: grid; grid-template-columns: 1fr .72fr; align-items: end; gap: 60px; margin-bottom: 38px; }
+    .section-kicker { margin-bottom: 13px; color: #53877d; font-size: 9px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+    h2 { max-width: 650px; margin-bottom: 0; font-family: var(--display); font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.06em; }
+    .section-intro { max-width: 410px; margin: 0 0 3px; color: #71827d; font-size: 13px; line-height: 1.85; }
+    .offer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .offer-card { position: relative; min-height: 260px; padding: 29px 27px 27px; overflow: hidden; background: white; border: 1px solid var(--line); border-radius: 8px; }
+    .offer-card::after { content: ''; position: absolute; width: 105px; height: 105px; right: -39px; bottom: -42px; border: 1px solid rgba(16,47,53,.1); border-radius: 50%; box-shadow: 0 0 0 15px rgba(16,47,53,.025), 0 0 0 30px rgba(16,47,53,.02); }
+    .card-index { display: inline-block; margin-bottom: 30px; color: #67948a; font-size: 9px; font-weight: 800; letter-spacing: .18em; }
+    .offer-card h3 { margin-bottom: 11px; font-family: var(--display); font-size: 21px; font-weight: 800; letter-spacing: -.045em; }
+    .offer-card p { max-width: 285px; margin-bottom: 0; color: #73837f; font-size: 12px; line-height: 1.8; }
+    .offer-card:nth-child(2) { background: #edf3ed; }
+    .offer-card:nth-child(3) { background: #f6eee3; }
+    .availability { display: flex; align-items: center; gap: 16px; margin-top: 24px; padding: 17px 20px; border-left: 3px solid var(--coral); background: #f3f0e8; color: #60736e; font-size: 11px; line-height: 1.65; }
+    .availability strong { color: var(--ink); }
+    .story { background: var(--sea-light); }
+    .story-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: center; }
+    .story-copy h2 { margin-bottom: 22px; }
+    .story-copy p { max-width: 480px; margin-bottom: 14px; color: #657a74; font-size: 13px; line-height: 1.9; }
+    .story-signature { margin-top: 25px; color: var(--ink); font-family: var(--serif); font-size: 20px; font-style: italic; }
+    .facts-card { padding: 32px; background: white; border-radius: 9px; box-shadow: 0 18px 45px rgba(16,47,53,.06); }
+    .facts-card h3 { margin-bottom: 23px; font-family: var(--display); font-size: 17px; letter-spacing: -.03em; }
+    .facts-list { margin: 0; }
+    .facts-row { display: flex; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 11px; }
+    .facts-row:last-child { border-bottom: 0; }
+    .facts-row dt { color: #82918c; }
+    .facts-row dd { margin: 0; text-align: right; font-weight: 700; }
+    .steps-section { background: var(--paper); }
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 42px; }
+    .step { padding-top: 21px; border-top: 1px solid var(--line); }
+    .step-number { display: block; margin-bottom: 20px; color: var(--coral); font-family: var(--display); font-size: 12px; font-weight: 800; }
+    .step h3 { margin-bottom: 10px; font-family: var(--display); font-size: 17px; letter-spacing: -.035em; }
+    .step p { max-width: 290px; margin-bottom: 0; color: #71827d; font-size: 12px; line-height: 1.8; }
+    .contact { position: relative; overflow: hidden; background: var(--ink); color: white; }
+    .contact::before { content: ''; position: absolute; left: -180px; bottom: -350px; width: 570px; height: 570px; border: 1px solid rgba(200,222,213,.17); border-radius: 50%; box-shadow: 0 0 0 45px rgba(200,222,213,.035), 0 0 0 90px rgba(200,222,213,.025); }
+    .contact-inner { position: relative; display: grid; grid-template-columns: 1fr .75fr; gap: 80px; align-items: center; }
+    .contact h2 { max-width: 560px; margin-bottom: 18px; }
+    .contact-copy { max-width: 500px; margin-bottom: 26px; color: rgba(255,255,255,.68); font-size: 13px; line-height: 1.85; }
+    .contact .eyebrow { color: #d9b98e; }
+    .contact-details { padding: 28px; border: 1px solid rgba(255,255,255,.18); border-radius: 8px; background: rgba(255,255,255,.045); }
+    .detail { display: flex; flex-direction: column; gap: 6px; padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.13); }
+    .detail:last-child { border-bottom: 0; }
+    .detail-label { color: rgba(255,255,255,.5); font-size: 9px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+    .detail a, .detail span:last-child { color: white; font-size: 14px; font-weight: 700; text-decoration: none; }
+    .detail a:hover { color: #e8bd8b; }
+    .footer { padding: 22px 0; background: #0b252a; color: rgba(255,255,255,.48); }
+    .footer-inner { width: min(1160px, calc(100% - 48px)); margin: auto; display: flex; justify-content: space-between; gap: 20px; font-size: 9px; }
+    .footer strong { color: rgba(255,255,255,.78); font-weight: 700; }
+    @media (max-width: 850px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 38px; padding: 58px 0 56px; }
+      .hero-visual { max-width: 680px; }
+      .hero-photo { height: 340px; }
+      .section-head { grid-template-columns: 1fr; gap: 18px; }
+      .story-grid, .contact-inner { grid-template-columns: 1fr; gap: 38px; }
+      .story-grid { align-items: start; }
+      .contact-details { max-width: 540px; }
+    }
+    @media (max-width: 620px) {
+      .nav-wrap { width: min(100% - 32px, 1160px); min-height: 70px; }
+      .nav-links { gap: 14px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links .nav-cta { padding: 11px 13px; font-size: 11px; }
+      .brand-mark { width: 39px; height: 39px; }
+      .brand-name { font-size: 13px; }
+      .hero-inner, .container, .trust-inner, .footer-inner { width: min(100% - 32px, 1160px); }
+      .hero-inner { min-height: 0; padding: 51px 0 49px; }
+      h1 { font-size: clamp(42px, 13vw, 61px); }
+      .hero-copy { font-size: 13px; }
+      .hero-photo { height: 260px; }
+      .trust-inner { min-height: 0; padding: 17px 0; flex-wrap: wrap; }
+      .trust-copy { order: 3; width: 100%; }
+      .section { padding: 72px 0; }
+      .offer-grid, .steps-grid { grid-template-columns: 1fr; }
+      .offer-card { min-height: 220px; }
+      .card-index { margin-bottom: 22px; }
+      .availability { align-items: flex-start; }
+      .facts-card { padding: 24px 20px; }
+      .facts-row { font-size: 10px; }
+      .contact-inner { gap: 28px; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">KONSEPTUTKAST · IKKE OFFISIELL NETTSIDE</div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Askøykreps – til toppen">
+        <span class="brand-mark">AK</span>
+        <span><span class="brand-name">Askøykreps</span><span class="brand-sub">Fangst og salg · Askøy</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Hovedmeny">
+        <a href="#fangst">Fangst</a>
+        <a href="#om">Om oss</a>
+        <a href="#kontakt" class="nav-cta">Ta kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Fangst og salg · Askøy / Bergen</p>
+          <h1>Fra havet.<span>Rett til deg.</span></h1>
+          <p class="hero-copy">Levende sjøkreps og fersk fisk fra Askøy. Ta kontakt med Askøykreps for å høre hva som er i fangsten, avtale bestilling og finne et passende hentetidspunkt.</p>
+          <div class="button-row">
+            <a class="button button-primary" href="tel:+4745851159">Ring for bestilling <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#fangst">Se hva vi tilbyr</a>
+          </div>
+          <p class="hero-note">Utvalget følger fangst og sesong. Dagens tilgjengelighet avtales direkte.</p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img class="hero-photo" src="https://img4.foodyas.com/235/100/1529058562351000.jpg" alt="Sjøkreps i fangstredskap" loading="eager" fetchpriority="high">
+            <div class="photo-caption">Fangst fra Askøykreps' offentlige profil</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust-inner">
+        <span class="trust-title">Lokalt forankret på Askøy</span>
+        <span class="trust-copy">Fangst og salg av sjøkreps, krabber og ulike fiskeslag.</span>
+        <span class="trust-pill">Etablert 2021</span>
+      </div>
+    </div>
+
+    <section class="section" id="fangst">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Fra egen fangst</p>
+            <h2>God sjømat starter med gode råvarer.</h2>
+          </div>
+          <p class="section-intro">Askøykreps fanger og selger sjøkreps og fisk direkte. Hva som er tilgjengelig, varierer med fangst, vær og sesong – ta kontakt for siste oppdatering.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <span class="card-index">01 / SJØKREPS</span>
+            <h3>Levende sjøkreps</h3>
+            <p>Sjøkreps sortert etter størrelse og ønsker. Spør om dagens fangst og tilgjengelige størrelser før du bestiller.</p>
+          </article>
+          <article class="offer-card">
+            <span class="card-index">02 / FERSK FISK</span>
+            <h3>Fisk fra kysten</h3>
+            <p>Fersk, hel fisk fra fangsten. Tidligere fangster har blant annet omfattet breiflabb, lange, lysing og sei.</p>
+          </article>
+          <article class="offer-card">
+            <span class="card-index">03 / KAISALG</span>
+            <h3>Bestill og hent</h3>
+            <p>Avtal bestilling og henting direkte med Askøykreps. Ved kaisalg får du beskjed om sted og tidspunkt.</p>
+          </article>
+        </div>
+        <div class="availability"><span aria-hidden="true">↗</span><span><strong>Fangsten bestemmer utvalget.</strong> Kontakt oss for dagens tilgjengelighet, pris og praktisk informasjon. Husk å avtale bestilling før du møter opp.</span></div>
+      </div>
+    </section>
+
+    <section class="section story" id="om">
+      <div class="container story-grid">
+        <div class="story-copy">
+          <p class="section-kicker">Om Askøykreps</p>
+          <h2>Et lite fiskerifirma med røtter på Askøy.</h2>
+          <p>Askøykreps AS holder til på Hauglandshella og driver med fiske og fangst i sjø. Virksomheten omfatter fangst av sjøkreps, krabber og ulike typer fisk.</p>
+          <p>Med direkte kontakt får du vite hva som er tilgjengelig, hvordan fangsten er sortert og når den kan hentes. Bestilling og henting avtales på forhånd.</p>
+          <div class="story-signature">Fra kysten rundt Askøy.</div>
+        </div>
+        <aside class="facts-card" aria-label="Bedriftsinformasjon">
+          <h3>Bedriftsinformasjon</h3>
+          <dl class="facts-list">
+            <div class="facts-row"><dt>Foretak</dt><dd>Askøykreps AS</dd></div>
+            <div class="facts-row"><dt>Org.nr.</dt><dd>927 421 925</dd></div>
+            <div class="facts-row"><dt>Etablert</dt><dd>2021</dd></div>
+            <div class="facts-row"><dt>Bransje</dt><dd>Fiske og fangst i sjø</dd></div>
+            <div class="facts-row"><dt>Adresse</dt><dd>Hanøyvegen 628<br>5310 Hauglandshella</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">En enkel bestilling</p>
+            <h2>Fra forespørsel til henting.</h2>
+          </div>
+          <p class="section-intro">Siden fangsten varierer, er det enklest å ta kontakt først. Da kan vi avklare utvalg, mengde, pris og tidspunkt.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step"><span class="step-number">01</span><h3>Ta kontakt</h3><p>Ring eller send en e-post og fortell hva du ønsker å bestille.</p></article>
+          <article class="step"><span class="step-number">02</span><h3>Avklar fangsten</h3><p>Vi avklarer hva som er tilgjengelig, mengde, pris og hentested.</p></article>
+          <article class="step"><span class="step-number">03</span><h3>Hent som avtalt</h3><p>Møt opp til avtalt tid. Ta med egnet beholder til sjøkrepsen.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontakt">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">Kontakt Askøykreps</p>
+          <h2>Hva ligger i dagens fangst?</h2>
+          <p class="contact-copy">Ta kontakt for å høre hva som er tilgjengelig, få pris eller avtale bestilling og henting. Vi svarer gjerne på spørsmål før du bestiller.</p>
+          <div class="button-row">
+            <a class="button button-primary" href="tel:+4745851159">Ring 458 51 159 ↗</a>
+            <a class="button button-outline" href="mailto:askoykrepsas@gmail.com">Send e-post</a>
+          </div>
+        </div>
+        <div class="contact-details">
+          <div class="detail"><span class="detail-label">Telefon</span><a href="tel:+4745851159">458 51 159</a></div>
+          <div class="detail"><span class="detail-label">E-post</span><a href="mailto:askoykrepsas@gmail.com">askoykrepsas@gmail.com</a></div>
+          <div class="detail"><span class="detail-label">Adresse</span><span>Hanøyvegen 628, 5310 Hauglandshella</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner"><span>© Askøykreps AS · Konseptutkast</span><span><strong>Ikke offisiell nettside</strong></span></div>
+  </footer>
+</body>
+</html>
